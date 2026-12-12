@@ -1,0 +1,6 @@
+outputs/
+data*/
+*.npy
+*.pt
+.venv/
+__pycache__/
